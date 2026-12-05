@@ -2,6 +2,10 @@
 
 ## Upcoming
 
+### Fixed
+
+- Fixed a `TypeError` thrown when leaving the page, introduced in 0.3.0.
+
 ## 0.3.0
 
 ### Changed
